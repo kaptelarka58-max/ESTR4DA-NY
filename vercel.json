@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "node build.mjs",
+  "outputDirectory": "public",
+  "functions": {
+    "api/status.mjs": { "includeFiles": "private/preview.key" },
+    "api/audio.mjs": { "includeFiles": "private/{preview.key,Estr4da NY MUSICLE.mp3}" }
+  },
+  "rewrites": [
+    { "source": "/status", "destination": "/api/status" },
+    { "source": "/audio", "destination": "/api/audio" }
+  ]
+}
